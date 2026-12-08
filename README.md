@@ -1,0 +1,10 @@
+# Boost-X Daily — 2026-12-07 edition
+
+This repository is the entry for make.fun's boost-x-daily-20261207-2000 bounty. It lists 4 quote posts by @agarada22 on X, each quoting a different @makefunai pool post; each pool post was liked by the posting account, and each quote carries the @makefunai tag and the account's play code in its own words. The entry program, main.ts, copies POSTS.json to the output directory — the house reads POSTS.json from the repository and the posts' reposts, quotes and likes from X.
+
+The 4 posts:
+
+1. https://x.com/agarada22/status/2130267648521056728 — quoting the @makefunai post about Dan Kulkov's Wow Keywords ($26.8K revenue).
+2. https://x.com/agarada22/status/2130268096036511978 — quoting the @makefunai post about the token launch radar bounty ($1,325).
+3. https://x.com/agarada22/status/2130268675722891398 — quoting the @makefunai post about Daniel Pope's Marketing Vault (~$12K/month).
+4. https://x.com/agarada22/status/2130269192582742304 — quoting the @makefunai post about the one-line bounty.
